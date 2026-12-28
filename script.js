@@ -50,7 +50,9 @@ const words=[
 
 "Web Security Specialist",
 
-"API Security Researcher"
+"API Security Researcher",
+
+"Agentic Hunter"
 
 ];
 
